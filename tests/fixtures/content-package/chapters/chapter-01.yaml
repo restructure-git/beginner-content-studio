@@ -1,0 +1,42 @@
+id: chapter-01
+title: インターネットの向こう側
+learning_goal:
+- 「インターネット」が指す実体（ネットワークのネットワーク）を説明できる
+core_message: 普段使っているWebサービスの裏側に通信相手がいることを理解する
+sections:
+- id: goal
+  title: この章のゴール
+  explanation: '- 「インターネット」が指す実体（ネットワークのネットワーク）を説明できる'
+  key_terms:
+  - インターネット
+  misconceptions: []
+  visual_refs: []
+- id: diagram
+  title: 図解
+  explanation: "```\nあなたのPC --> ルーター --> インターネット --> サーバー\n```"
+  key_terms:
+  - サーバー
+  misconceptions: []
+  visual_refs:
+  - fig-ch01-01
+- id: explanation
+  title: 本文解説（なぜそうなるのか）
+  explanation: 'インターネットは1つの巨大なコンピュータではなく、ネットワーク同士をつなぐネットワークです。
+
+    近くのネットワーク同士だけをつなぎ、それを束ねることで全世界とつながります。'
+  key_terms:
+  - インターネット
+  - サーバー
+  misconceptions: []
+  visual_refs: []
+- id: misconceptions
+  title: よくある誤解
+  explanation: 「Wi-Fiとインターネットは同じもの」という誤解があります。実際には異なる技術です。
+  key_terms:
+  - インターネット
+  misconceptions:
+  - 「Wi-Fiとインターネットは同じもの」という誤解があります。実際には異なる技術です。
+  visual_refs: []
+summary:
+- Webページは自分のパソコンの中に最初から入っているのか
+- 'この章のゴール: 普段使っているWebサービスの裏側に通信相手がいることを理解する'

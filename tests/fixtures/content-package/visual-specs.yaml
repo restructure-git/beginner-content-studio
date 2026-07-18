@@ -1,0 +1,6 @@
+visuals:
+- id: fig-ch01-01
+  type: flow
+  chapter: chapter-01
+  caption: 図1-1 あなたのPCからWebサーバーまでの中継経路
+  status: rendered

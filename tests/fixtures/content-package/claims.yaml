@@ -1,0 +1,7 @@
+claims:
+- id: claim-001
+  text: インターネットは1つの巨大なコンピュータではなく、ネットワーク同士をつなぐネットワークです。
+  source: knowledge/network/01_internet.md
+- id: claim-002
+  text: 近くのネットワーク同士だけをつなぎ、それを束ねることで全世界とつながります。
+  source: knowledge/network/01_internet.md
