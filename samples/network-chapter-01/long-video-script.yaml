@@ -1,0 +1,163 @@
+metadata:
+  content_id: network-beginner-chapter-01
+  title: インターネットの向こう側
+  audience: ネットワークを初めて学ぶ人
+  language: ja
+  estimated_duration_seconds: 360
+  tone: やさしく、具体的で、落ち着いた説明
+  source_chapter: chapter-01
+learning_goal:
+- 「インターネット」が指す実体（ネットワークのネットワーク）を説明できる
+- 自分のPCが世界中のサーバーとどうつながっているかを図で説明できる
+- AI開発（API呼び出し・MCP通信）がインターネットの上でどう動いているかをイメージできる
+core_message: '普段使っているWebサービスの裏側に通信相手がいることを理解する
+
+  '
+scenes:
+- id: scene-001
+  role: hook
+  estimated_duration_seconds: 30
+  visual_intent: 'ユーザーがニュースアプリを開く様子を映す。
+
+    '
+  narration: 'Q.あなたが今スマホでニュースアプリを開くとき、そのニュースの文章は「どこ」にありますか？スマートフォンの中でしょうか？それとも別の場所でしょうか？
+
+    '
+  on_screen_text:
+  - Q. ニュース記事はどこにある？
+  key_terms:
+  - サーバー
+  source_refs: []
+  needs_review: false
+  review_notes: []
+- id: scene-002
+  role: explanation
+  estimated_duration_seconds: 60
+  visual_intent: 'ネットワークの概念を説明するためのシンプルな図解。
+
+    '
+  narration: 'インターネットは1つの巨大なコンピュータではなく、「ネットワーク同士をつなぐネットワーク」です。郵便制度に例えると分かりやすい。あなたの家(PC)から、地域の郵便局(ルーター)、さらに全国の配送網(ISP)を経由して、最終的に相手の家(サーバー)に手紙(データ)が届きます。
+
+    '
+  on_screen_text:
+  - インターネットはネットワークの集合体
+  key_terms:
+  - サーバー
+  - ルーター
+  - ISP
+  - インターネット
+  source_refs:
+  - claim-001
+  - claim-002
+  - claim-003
+  - claim-004
+  needs_review: false
+  review_notes: []
+- id: scene-003
+  role: example
+  estimated_duration_seconds: 60
+  visual_intent: 'ネットワークの概念を具体的な例で説明する。
+
+    '
+  narration: 'なぜこの仕組みが必要なのか？世界中の全てのPCを直接1本の線でつなぐことは物理的に不可能だからです。そこで、近くのネットワーク同士だけをつなぎ、それをどんどん束ねていくことで、間接的に全世界とつながる仕組みが生まれました。
+
+    '
+  on_screen_text:
+  - なぜこの仕組みが必要？
+  key_terms:
+  - サーバー
+  - ルーター
+  - ISP
+  - インターネット
+  source_refs:
+  - claim-005
+  - claim-006
+  needs_review: false
+  review_notes: []
+- id: scene-004
+  role: diagram
+  estimated_duration_seconds: 90
+  visual_intent: 'ユーザーのPCからWebサーバーまでの中継経路を図解。
+
+    '
+  narration: '自分のPC/スマホは「クライアント」と呼ばれ、ニュース会社のサーバーと通信するためには、家庭用ルーター、ISP（プロバイダ）、インターネットを通じてデータが送られます。
+
+    '
+  on_screen_text:
+  - あなたのPC → 家庭用ルーター → ISP → インターネット → ニュース会社のサーバー
+  key_terms:
+  - クライアント
+  - サーバー
+  - ルーター
+  - ISP
+  - インターネット
+  source_refs: []
+  needs_review: false
+  review_notes: []
+- id: scene-005
+  role: misconception
+  estimated_duration_seconds: 60
+  visual_intent: 'Wi-Fiとインターネットの違いを図解。
+
+    '
+  narration: '「Wi-Fiとインターネットは同じもの」という誤解がよくあります。Wi-Fiは機器同士を無線でつなぐ技術（スイッチの無線版）に過ぎず、インターネットに接続していなくても、Wi-Fiルーターだけでオフラインの社内LANを作ることができます。「Wi-Fiがある＝インターネットにつながっている」とは限りません。
+
+    '
+  on_screen_text:
+  - Wi-Fiとインターネットは異なる
+  key_terms:
+  - ルーター
+  - インターネット
+  source_refs: []
+  needs_review: false
+  review_notes: []
+- id: scene-006
+  role: recap
+  estimated_duration_seconds: 30
+  visual_intent: 'この章で学んだ要点をまとめた図解。
+
+    '
+  narration: 'インターネットは、世界中のネットワークが相互接続した集合体です。あなたのPCからWebサーバーまでデータはルーター、ISP、インターネットを通じて送られます。Wi-Fiとインターネットは異なる概念です。
+
+    '
+  on_screen_text:
+  - 要点：
+  - '- インターネットの実態'
+  - '- データの経路'
+  - '- Wi-Fiとインターネットの違い'
+  key_terms:
+  - サーバー
+  - ルーター
+  - ISP
+  - インターネット
+  source_refs: []
+  needs_review: false
+  review_notes: []
+- id: scene-007
+  role: question
+  estimated_duration_seconds: 90
+  visual_intent: '理解度チェックの問題を表示。
+
+    '
+  narration: '**○×問題**1. インターネットは1つの会社が管理する1つの巨大なコンピュータである。（　）<br> **四択問題**2.インターネットの実体として最も正しいものはどれか。<br>
+    a.単一の超高性能サーバー<br> b.世界中のネットワークを相互接続した集合体<br> c.Wi-Fiの電波そのもの<br> d.ブラウザの機能の一つ
+
+    '
+  on_screen_text:
+  - 理解度チェック
+  - '- ○×問題：インターネットは1つの巨大なコンピュータ？'
+  - '- 四択問題：インターネットの実体とは？'
+  key_terms:
+  - サーバー
+  - ルーター
+  - ISP
+  - インターネット
+  source_refs: []
+  needs_review: false
+  review_notes: []
+recap:
+- インターネットは世界中のネットワークが相互接続した集合体
+- データの経路：クライアント → ルーター → ISP → インターネット → サーバー
+- Wi-Fiとインターネットは異なる概念
+next_question: 次回は、インターネットを通じてどのように通信が行われるのかを詳しく学びます。あなたが日常で使っているインターネットの仕組みに迫ります。
+schema_version: 1

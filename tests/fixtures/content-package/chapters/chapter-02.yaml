@@ -1,0 +1,14 @@
+id: chapter-02
+title: あなたのPCの住所
+learning_goal:
+- IPアドレスの役割を説明できる
+core_message: インターネット上で機器を特定する仕組みを理解する
+sections:
+- id: explanation
+  title: 本文解説（なぜそうなるのか）
+  explanation: IPアドレスは、ネットワーク上の住所です。
+  key_terms: []
+  misconceptions: []
+  visual_refs: []
+summary:
+- 要点1

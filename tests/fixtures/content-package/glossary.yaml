@@ -1,0 +1,13 @@
+terms:
+- term: インターネット
+  reading: いんたーねっと
+  short_definition: 世界中のネットワークを相互接続した集合体
+  first_chapter: chapter-01
+  aliases: []
+  avoid: []
+- term: サーバー
+  reading: さーばー
+  short_definition: 要求に応じてサービスや情報を提供する側のコンピュータ
+  first_chapter: chapter-01
+  aliases: []
+  avoid: []
