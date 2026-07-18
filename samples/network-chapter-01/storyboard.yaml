@@ -1,0 +1,143 @@
+frames:
+- id: frame-001
+  scene_id: scene-001
+  duration_seconds: 30
+  shot_type: close-up
+  background: 'ユーザーがスマートフォンを操作する様子
+
+    '
+  subjects:
+  - スマートフォン
+  - 新聞アプリのアイコン
+  action: 'アイコンから記事画面への遷移
+
+    '
+  narration_ref: scene-001
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - Q. ニュース記事はどこにある？
+  transition: cut
+- id: frame-002
+  scene_id: scene-002
+  duration_seconds: 60
+  shot_type: diagram
+  background: '簡単なネットワーク概念図の背景
+
+    '
+  subjects:
+  - PCとサーバーを結ぶ線
+  - ネットワーク接続の矢印
+  action: '図解が徐々に表示されていく
+
+    '
+  narration_ref: scene-002
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - インターネットはネットワークの集合体
+  transition: cut
+- id: frame-003
+  scene_id: scene-003
+  duration_seconds: 60
+  shot_type: diagram
+  background: 'ネットワーク接続を示す図解の背景
+
+    '
+  subjects:
+  - 地域別に分散したPCとサーバー
+  - 中継点としてのルーター
+  action: '図解が徐々に表示されていく
+
+    '
+  narration_ref: scene-003
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - なぜこの仕組みが必要？
+  transition: cut
+- id: frame-004
+  scene_id: scene-004
+  duration_seconds: 90
+  shot_type: diagram
+  background: 'ネットワーク接続を示す図解の背景
+
+    '
+  subjects:
+  - fig-ch01-01
+  action: '図解が徐々に表示されていく
+
+    '
+  narration_ref: scene-004
+  visual_source:
+    type: content-package
+    reference: fig-ch01-01
+  on_screen_text:
+  - あなたのPC → 家庭用ルーター → ISP → インターネット → ニュース会社のサーバー
+  transition: cut
+- id: frame-005
+  scene_id: scene-005
+  duration_seconds: 60
+  shot_type: diagram
+  background: 'Wi-Fiとインターネットの違いを示す図解の背景
+
+    '
+  subjects:
+  - ルーターとPC間の無線接続
+  - ISP経由のインターネット接続
+  action: '図解が徐々に表示されていく
+
+    '
+  narration_ref: scene-005
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - Wi-Fiとインターネットは異なる
+  transition: cut
+- id: frame-006
+  scene_id: scene-006
+  duration_seconds: 30
+  shot_type: diagram
+  background: 'この章の要点をまとめた図解の背景
+
+    '
+  subjects:
+  - インターネットの概念
+  - データの経路
+  - Wi-Fiとインターネットの違い
+  action: '図解が徐々に表示されていく
+
+    '
+  narration_ref: scene-006
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - 要点： - インターネットの実態 - データの経路 - Wi-Fiとインターネットの違い
+  transition: cut
+- id: frame-007
+  scene_id: scene-007
+  duration_seconds: 90
+  shot_type: diagram
+  background: '理解度チェック問題を示す背景
+
+    '
+  subjects:
+  - ○×問題の選択肢
+  - 四択問題の選択肢
+  action: '問題が徐々に表示されていく
+
+    '
+  narration_ref: scene-007
+  visual_source:
+    type: generated
+    reference: null
+  on_screen_text:
+  - 理解度チェック - ○×問題：インターネットは1つの巨大なコンピュータ？ - 四択問題：インターネットの実体とは？
+  transition: cut
+source_script: long-video-script.yaml
+schema_version: 1
